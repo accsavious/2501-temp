@@ -1,0 +1,11 @@
+
+Ideas:
+Polars
+Seaborn
+Plotly
+Altair
+Bokeh
+missingno
+WordCloud
+
+Try to start charts at 0
