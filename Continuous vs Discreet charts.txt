@@ -1,0 +1,14 @@
+Continuous charts
+histogram
+- width of bins
+line chart
+- trend
+scatter plot
+- relationship between 2 things
+
+Discrete data charts
+bar chart
+-comparisons
+pie charts
+-proportions
+heatmap

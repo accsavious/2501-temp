@@ -1,0 +1,49 @@
+Dont omit annotations
+
+
+Distortion
+start the bottom at 0.
+
+
+dont record an incomplete month for timed data
+
+Dont widen an object represented in vertical data
+3    | | |
+2    | | |
+1 |  | | |
+  1   2	
+2 looks 9 times larger
+
+Comparison checklist
+Are the periods the same
+are the units and definitions consistent
+are the groups comparagle in size
+is the denominator the sam
+does the axis start at zero
+
+AVOID 3d
+Dont use Choropleths for absolute values
+Use relative or normalized values
+Choropleth is: color legend for a colored map
+Choropleth map is a map that uses gradient between two colors
+to visualize intensity, or other colors for other values.
+
+When 3d? Multivariate analysis,
+Surface plotting
+
+Be careful with Color
+Similar colors can imply a relationship between the colors
+Colors can draw attention. Darker colors draw more attention
+Sequential vs diverging vs qualatative palettes
+be careful 
+Color creates a heirarchy
+color can imply importance, danger, success
+Tons of unrelated colors can make things more important than they are
+Rainbows can imply boundaries that might not exist
+Color can imply comparison
+
+If all sections are grey, but one is red, the red one stands out.
+
+Proportions should add upt to one whole
+
+

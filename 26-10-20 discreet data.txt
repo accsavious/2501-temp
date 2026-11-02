@@ -1,0 +1,5 @@
+histogram, x = category, y = no. of orders
+bar chart, x = day, y = no. of tickets
+pareto chart, x = priority level of tickets, y left = frequency of occurrence, y right = cumulative % of tickets
+depends on what is meant by "most": proportionally (pareto) or numerically (bar) most?
+mosaic plot, x = team, y = ticket priority, different colour for each priority
