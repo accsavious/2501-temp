@@ -1,0 +1,18 @@
+Location:
+Median
+mean
+mode
+quartiles
+
+spread:
+standard deviation
+variance
+range,
+IQR
+
+Shape:
+left or right skewed?
+
+Dependence
+Does the data correlate?
+

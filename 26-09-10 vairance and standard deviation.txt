@@ -72,6 +72,6 @@ an observation that is unusually far from the rest
 Commonly identified with the 1.5 IQR rule
 Interquarterly range
 lower fence is Q1 - 1.5 * IQR
-Upper fence is Q1 + 1.5 * IQR
+Upper fence is Q3 + 1.5 * IQR
 
 
