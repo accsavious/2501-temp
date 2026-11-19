@@ -1,0 +1,60 @@
+can data be neutral?
+
+Ask yourself, are:
+The data are factually correct
+-measures data quality
+the sample is representative
+- check data for 
+the measure is valid
+the decision rule is fair
+the consequences are acceptable
+
+types of bias
+Sampling bias: not enough data
+
+Measurement bias: variable is measured in a way
+that is systematically inaccurate or inconsistent across groups
+
+Historical bias: data reflects world as it was, and can reproduce inequities
+
+Survivorship bias: analysis only includes cases that "survive" a process ignoring
+those who dropped out or failed
+
+Selection bias: process determining who enters the dataset systematicall excludes
+participants
+
+Label biast: the target variable reflects a human/institutional process instead of
+objective truth
+
+Proxy bias: a convenient variable such as cost, arrests, or attendance is treated as
+equivalent to need, crime or engagement.
+A variable is used to represent an second, semi-related value.
+
+Aggregation: one model or conclusion is applied across groups whose relationship differ
+
+Automation bias: people deferring to a machine decision, because it appears
+mathematical or objective
+
+confirmation bias: analyst gives weight to evidence supporting the expected conclusion
+
+representation bias
+
+construct-validity: measuring something that is not directly measurable
+
+
+Where can bias come from?
+Problem framing: who decided what question to ask?
+Data collection: who was included, excluded, undercounted, measured poorly?
+labels and proxies: does the variable actually represent what we claim it does
+Analysis and modelling: which assumptions, thresholds, and metrics were selected?
+(why did we say 5 log ins?)
+
+interpretation: are correlation and causation being confused
+communications: which comparisons scales and categories and uncertainties are shown
+Deployment
+
+Case studies
+crash test dummies and the "small female"
+crash-test dummies are based on a specific body side
+the "female" dummy is just a male scaled down
+This means there was greater danger 
