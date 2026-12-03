@@ -1,0 +1,15 @@
+Exploratory data analysis
+descriptive: what happened?
+We get summaries, dashboards, trends
+
+Diagnostic: why did it happen?
+root-cause exploration, segmentation
+
+Predictive: what will likely happen next?
+Forecast, risk scoring
+
+Prescriptive: what should we do next? (doctor prescribes a cure)
+Recommendations, optimization choices
+
+Exploratory analysis is about finding patterns, anomalies and relationships
+Explanatory analysis is telling a story: communicating key insights
